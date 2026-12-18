@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace recency sorting",
+    "description": "Orders sidebar Workspace groups by the latest human activity, newest first; Workspaces without activity fall back to creation time. The order is saved in the Workspace registry; manual drags last until the next activity or Workspace/archive change. Disable the plugin to stop automatic ordering."
+  }
+}

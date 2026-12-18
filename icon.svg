@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="5.5" y="9" width="14" height="4.4" rx="2.2" fill="url(#workspace-recency-mark)" />
+  <rect x="5.5" y="15.8" width="11" height="4.4" rx="2.2" fill="#7096C4" />
+  <rect x="5.5" y="22.6" width="14" height="4.4" rx="2.2" fill="#4A65E8" />
+  <circle cx="26" cy="12" r="5.4" stroke="url(#workspace-recency-mark)" stroke-width="2.1" />
+  <path d="M26 9V12L28.2 13.3" stroke="url(#workspace-recency-mark)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <defs>
+    <linearGradient id="workspace-recency-mark" x1="18" y1="6.6" x2="18" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF" />
+      <stop offset="1" stop-color="#4A65E8" />
+    </linearGradient>
+  </defs>
+</svg>

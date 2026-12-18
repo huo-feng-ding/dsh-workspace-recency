@@ -1,0 +1,3 @@
+- insert:
+    - id: workspace-recency
+      name: 'dsh-workspace-recency'
